@@ -140,6 +140,7 @@ run(tailwindCommand, ['-i', './src/input.css', '-o', './dist/output.css', '--min
 
 copyFileSync(sourceHtmlPath, path.join(distDir, 'index.html'));
 copyDirContents(staticDir, distDir);
+run('npm', ['run', 'build:js']);
 
 for (const name of [
   'apple-touch-icon.png',

@@ -7,7 +7,8 @@
     "dev": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
     "build:css": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
     "build": "node ./scripts/build.mjs",
-    "preview": "python3 -m http.server 4173 -d dist"
+    "preview": "python3 -m http.server 4173 -d dist",
+    "build:js": "esbuild static/site.js static/cookies.js static/recept.js --minify --outdir=dist --out-extension:.js=.min.js"
   },
   "keywords": [
     "mojito",
@@ -25,6 +26,7 @@
     "@tailwindcss/cli": "^4.2.2",
     "@tailwindcss/forms": "^0.5.11",
     "autoprefixer": "^10.4.27",
+    "esbuild": "^0.28.2",
     "postcss": "^8.5.9",
     "tailwindcss": "^4.2.2"
   }

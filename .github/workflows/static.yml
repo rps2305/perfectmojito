@@ -37,6 +37,7 @@ jobs:
       - name: Build website
         run: |
           npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --minify
+          npm run build:js
           cp src/index.html dist/index.html
 
       - name: Setup Pages
