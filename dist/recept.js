@@ -20,6 +20,20 @@
     const title = 'De perfecte mojito voor ' + count.textContent;
     const url = document.querySelector('link[rel=canonical]').href + '#recept';
     byId('share-mix').href = 'https://wa.me/?text=' + encodeURIComponent([title, ...ingredients, url].join('\n'));
+    const packs = [
+      Math.ceil(n * 60 / 700) + ' × 700 ml witte rum',
+      n + (n === 1 ? ' limoen' : ' limoenen'),
+      (5 * n) + '–' + (7 * n) + ' takjes munt en ' + n + (n === 1 ? ' munttop' : ' munttoppen'),
+      Math.ceil(n * 8 / 500) + ' × 500 g rietsuiker (nodig ca. ' + n * 8 + ' g)',
+      Math.ceil(n * 50 / 500) + ' × 500 ml spuitwater',
+      Math.ceil(n * 150 / 1000) + ' × 1 kg ijsblokjes',
+      'Optioneel: ca. ' + n * 5 + ' ml bruine rum'
+    ];
+    byId('packs').replaceChildren(...packs.map(textContent => Object.assign(document.createElement('li'), {textContent})));
+    const shopping = [title, ...packs].join('\n');
+    byId('send-list').dataset.list = shopping;
+    byId('send-list').href = 'https://wa.me/?text=' + encodeURIComponent(shopping);
+    byId('list-status').textContent = '';
     const paper = byId('paper');
     paper.replaceChildren();
     function line(tag, text) {

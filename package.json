@@ -8,7 +8,7 @@
     "build:css": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
     "build": "node ./scripts/build.mjs",
     "preview": "python3 -m http.server 4173 -d dist",
-    "build:js": "esbuild static/site.js static/cookies.js static/recept.js --minify --outdir=dist --out-extension:.js=.min.js"
+    "build:js": "esbuild static/site.js static/cookies.js static/recept.js static/extras.js --bundle --loader:.vtt=text --minify --outdir=dist --out-extension:.js=.min.js"
   },
   "keywords": [
     "mojito",

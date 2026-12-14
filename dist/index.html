@@ -11,11 +11,31 @@
   <link rel="me" href="https://www.instagram.com/perfect.mojito">
   
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://matomo.puntuale.nl; style-src 'self'; img-src 'self' data: https://matomo.puntuale.nl; connect-src 'self' https://matomo.puntuale.nl; base-uri 'none'; object-src 'none'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://matomo.puntuale.nl; style-src 'self'; media-src 'self' blob:; img-src 'self' data: https://matomo.puntuale.nl; connect-src 'self' https://matomo.puntuale.nl; base-uri 'none'; object-src 'none'; form-action 'self'">
   <link rel="stylesheet" href="output.css">
   <link rel="alternate" type="text/markdown" href="llms.txt" title="Recept in Markdown">
   <link rel="preload" as="image" href="images/webp/header-400.webp" imagesrcset="images/webp/header-400.webp 400w, images/webp/header-800.webp 800w, images/webp/header-1200.webp 1200w, images/webp/header-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
 
+  <link rel="alternate" hreflang="nl" href="https://perfect-mojito.nl/">
+  <link rel="alternate" hreflang="en" href="https://perfect-mojito.nl/en.html">
+  <link rel="alternate" hreflang="de" href="https://perfect-mojito.nl/de.html">
+  <link rel="alternate" hreflang="es" href="https://perfect-mojito.nl/es.html">
+  <link rel="alternate" hreflang="x-default" href="https://perfect-mojito.nl/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://perfect-mojito.nl/#receptvideo",
+    "name": "Zo maak je een Cubaanse mojito",
+    "description": "Een bartender maakt een mojito met limoen, munt en witte rum en voegt tot slot een scheutje bruine rum toe.",
+    "thumbnailUrl": "https://perfect-mojito.nl/video/mojito.webp",
+    "contentUrl": "https://perfect-mojito.nl/video/mojito.mp4",
+    "uploadDate": "2026-12-14T15:00:50Z",
+    "duration": "PT20S",
+    "inLanguage": "es",
+    "caption": "Nederlands"
+  }
+  </script>
   <!-- Fonts -->
   <link rel="preload" href="fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -60,6 +80,7 @@
   {
     "@context": "https://schema.org/",
     "@type": "Recipe",
+    "video": {"@id":"https://perfect-mojito.nl/#receptvideo"},
     "@id": "https://perfect-mojito.nl/#recept",
     "dateModified": "2026-12-14",
     "name": "Authentieke Cubaanse Mojito",
@@ -186,7 +207,7 @@
   <!-- Navigation -->
   <nav class="sticky top-0 z-40 bg-rum-50 border-b border-rum-200/30 md:bg-white" aria-label="Hoofdnavigatie">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-between gap-4">
-      <a href="/" class="flex items-center gap-3 min-w-0 group">
+      <a href="index.html" class="flex items-center gap-3 min-w-0 group">
         <img src="images/webp/logo-150.webp" srcset="images/webp/logo-150.webp 150w, images/webp/logo-200.webp 200w, images/webp/logo-300.webp 300w" sizes="(max-width: 768px) 40px, 44px" alt="The Perfect Mojito logo" class="h-10 w-auto md:h-11 flex-shrink-0 transition-transform duration-300 group-hover:scale-105" loading="eager" width="150" height="150">
         <span class="min-w-0 space-y-0.5">
           <span class="block text-base md:text-lg lg:text-xl font-display font-bold tracking-tight text-rum-900 leading-none truncate">The Perfect Mojito</span>
@@ -215,6 +236,10 @@
           <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-rum-500 transition-all duration-300 group-hover:w-full"></span>
         </a>
       </div>
+      <details class="lang-menu">
+        <summary aria-label="NL – kies de taal van het recept">NL</summary>
+        <div><a href="en.html" hreflang="en" lang="en">English</a><a href="de.html" hreflang="de" lang="de">Deutsch</a><a href="es.html" hreflang="es" lang="es">Español</a></div>
+      </details>
       <button id="menu-toggle" class="md:hidden p-2 text-rum-700 hover:text-rum-900 min-w-[44px] min-h-[44px] flex items-center justify-center border border-rum-200 rounded-lg hover:bg-rum-100 transition-colors" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
@@ -249,14 +274,15 @@
           vormen samen de klassieke basis.
         </p>
         
-        <div class="animate-on-scroll stagger-3 flex flex-col sm:flex-row gap-4 sm:gap-5">
+        <div class="animate-on-scroll stagger-3 flex flex-col sm:flex-row flex-wrap gap-4 sm:gap-5">
           <a href="#recept" class="btn-primary min-h-[48px] sm:min-h-[52px] text-base sm:text-lg px-8 sm:px-10">
             Bekijk Recept
             <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
             </svg>
           </a>
-          <a href="#geschiedenis" class="btn-secondary min-h-[48px] sm:min-h-[52px] text-base sm:text-lg px-8 sm:px-10">
+          <a href="#receptvideo" class="btn-secondary"><span aria-hidden="true">▷ &nbsp;</span> Bekijk de video</a>
+          <a href="#geschiedenis" class="history-link">
             Lees de Geschiedenis
           </a>
         </div>
@@ -371,6 +397,13 @@
             <button id="print-mix">Afdrukken</button>
             <a id="share-mix" target="_blank" rel="noopener noreferrer">Delen via WhatsApp</a>
           </div>
+          <details class="packing">
+            <summary>Boodschappen voor <span data-count>1 glas</span></summary>
+            <ul id="packs"></ul>
+            <small>Schatting per glas: 1 limoen, 8 g rietsuiker, 50 ml spuitwater en 150 g ijs.</small>
+            <div class="recipe-links"><button id="copy-list">Kopieer lijst</button><a target="_blank" rel="noopener noreferrer" id="send-list">WhatsApp</a></div>
+            <p role="status" id="list-status"></p>
+          </details>
           <p class="mt-6 text-sm"><a class="underline" href="#vragen">Veelgemaakte fouten</a> · <a class="underline" href="#verhaal">Mijn verhaal</a></p>
           </div>
         </aside>
@@ -378,6 +411,21 @@
     </div>
   </section>
 
+  <section class="extras tools-guide">
+    <details>
+      <summary>Wat heb je nodig achter de bar?</summary>
+      <div class="split">
+        <div><div class="tile tools-photo" role="img" aria-label="Maatbekertje, stamper, barlepel, glas, ijstang en rietje op een houten bar"></div></div>
+        <dl>
+          <dt>Een stevig glas</dt><dd><img src="media/glas.webp" width="72" height="72" loading="lazy" alt="Mojito in Ronalds Hoegaarden-glas">Ik gebruik een ruim Hoegaarden-glas. Een stevig longdrinkglas met dikke bodem werkt ook.</dd>
+          <dt>Stamper</dt><dd>Kneus de munt met een houten stamper of het ronde uiteinde van een houten lepel.</dd>
+          <dt>Barlepel</dt><dd>Een lange ijstheelepel komt ook tot op de bodem.</dd>
+          <dt>Jigger</dt><dd>Meet 60 ml af met een cocktailmaatje of een kleine maatbeker met milliliterstreepjes.</dd>
+          <dt>IJsblokjes en een rietje</dt><dd><img src="media/rietjes.webp" alt="Rietjes" width="72" height="72" loading="lazy"><img src="media/ijs.webp" alt="IJsblokjes" width="72" height="72" loading="lazy">Gebruik een ijstang of een schone lepel. Drink met een herbruikbaar rietje of direct uit het glas.</dd>
+        </dl>
+      </div>
+    </details>
+  </section>
   <!-- De Basis Section -->
   <section class="py-16 md:py-24 bg-white relative overflow-hidden" aria-labelledby="basis-heading">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
@@ -456,12 +504,18 @@
             Je maakt <span data-count>1 glas</span>. De hoeveelheden hieronder gelden per glas.</p>
 
           <figure id="receptvideo" class="mb-8">
+            <div class="movie">
             <video class="block w-full rounded-3xl bg-citrus-dark" controls playsinline preload="none"
                    width="1280" height="704" poster="video/mojito.webp" aria-labelledby="video-caption">
               <source src="video/mojito.mp4" type="video/mp4">
+              <track kind="captions" src="video/mojito-nl.vtt" srclang="nl" label="Nederlands">
               <a href="video/mojito.mp4">Bekijk de receptvideo (MP4)</a>
             </video>
+            <button hidden id="play-video" aria-label="Receptvideo afspelen">▶</button>
+            </div>
             <figcaption id="video-caption" class="mt-3 text-sm text-rum-800">Zo maak je een Cubaanse mojito · 20 seconden</figcaption>
+            <div class="recipe-links video-share"><button id="copy-video">Kopieer videolink</button><a href="https://wa.me/?text=https%3A%2F%2Fperfect-mojito.nl%2F%23receptvideo" target="_blank" rel="noopener noreferrer">Deel via WhatsApp</a></div>
+            <p id="video-status" role="status"></p>
           </figure>
 
           <div class="space-y-8">
@@ -578,6 +632,13 @@
     </div>
   </section>
 
+  <section class="extras rating">
+    <fieldset><legend>Hoe smaakt jouw mojito?</legend>
+      <div class="stars"><label><input type="radio" name="stars" value="1" aria-label="1 ster"><span aria-hidden="true">★</span></label><label><input type="radio" name="stars" value="2" aria-label="2 sterren"><span aria-hidden="true">★</span></label><label><input type="radio" name="stars" value="3" aria-label="3 sterren"><span aria-hidden="true">★</span></label><label><input type="radio" name="stars" value="4" aria-label="4 sterren"><span aria-hidden="true">★</span></label><label><input type="radio" name="stars" value="5" aria-label="5 sterren"><span aria-hidden="true">★</span></label></div>
+      <p id="score" role="status">Je beoordeling blijft in deze browser.</p>
+      <button hidden id="forget">Beoordeling wissen</button>
+    </fieldset>
+  </section>
   <section id="verhaal" class="max-w-4xl mx-auto px-6 py-16 flex flex-col sm:flex-row items-center gap-8 text-rum-800">
     <img src="images/webp/ronaldpunt-400.webp" srcset="images/webp/ronaldpunt-400.webp 400w, images/webp/ronaldpunt-800.webp 800w" sizes="208px" alt="Ronald Punt" loading="lazy" class="w-40 sm:w-52 rounded-[2rem]" width="300" height="400">
     <div>
@@ -856,6 +917,35 @@
     </div>
   </section>
 
+  <section class="extras" id="cuba">
+    <h2 class="section-title">Van Havana naar Varadero</h2>
+    <p>Kies een plaats op de kaart en ontdek vijf plekken uit het verhaal van de mojito.</p>
+    <div class="split">
+      <div class="island">
+        <img src="media/cuba.svg" width="640" height="290" alt="Cuba met Havana en Varadero aan de noordkust">
+        <button data-town="havana" aria-pressed="true">Havana</button>
+        <button data-town="varadero" aria-pressed="false">Varadero</button>
+        <a href="https://www.naturalearthdata.com/" rel="noopener noreferrer" target="_blank">Kaart · Natural Earth</a>
+      </div>
+      <div id="places">
+        <details data-city="havana" name="place" open><summary>La Bodeguita del Medio</summary><p>De kleine bar aan de Calle Empedrado speelt een hoofdrol in de verhalen over Hemingway en de mojito.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=La+Bodeguita+del+Medio+Habana+Cuba" rel="noopener noreferrer" target="_blank">Bekijk op de kaart ↗</a></details>
+        <details data-city="havana" name="place"><summary>El Floridita</summary><p>Hier staat de daiquiri in de schijnwerpers. Net als de mojito combineert die rum, suiker en limoen.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=El+Floridita+Habana+Cuba" rel="noopener noreferrer" target="_blank">Bekijk op de kaart ↗</a></details>
+        <details data-city="havana" name="place"><summary>Museo del Ron Havana Club</summary><p>Ontdek hoe suikerriet, distillatie en rijping de smaak van Cubaanse rum bepalen.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Museo+del+Ron+Havana+Club+Cuba" rel="noopener noreferrer" target="_blank">Bekijk op de kaart ↗</a></details>
+        <details data-city="havana" name="place"><summary>Oud Havana</summary><p>Van de pleinen van Habana Vieja loop je door smalle straatjes naar de bars uit dit verhaal.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Habana+Vieja+Cuba" rel="noopener noreferrer" target="_blank">Bekijk op de kaart ↗</a></details>
+        <details data-city="varadero" name="place"><summary>Hotel Las Américas</summary><p>In Varadero leerde ik in 2008 hoe een scheutje bruine rum boven op de mojito de eerste slok verandert.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Melia+Las+Americas+Varadero+Cuba" rel="noopener noreferrer" target="_blank">Bekijk op de kaart ↗</a></details>
+      </div>
+    </div>
+  </section>
+  <section class="extras split" id="muziek">
+    <div><h2 class="section-title">De klank van Cuba</h2><p>Vijf nummers voor aan de bar. Kies een nummer om het in Apple Music te openen.</p></div>
+    <ol>
+      <li><a href="https://music.apple.com/nl/album/chan-chan-live/1696929196?i=1696929198" target="_blank" rel="noopener noreferrer"><span>01</span><div><strong>Chan Chan (Live)</strong><br>Buena Vista Social Club</div><span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://music.apple.com/nl/album/guajira-guantanamera/341535479?i=341535897" target="_blank" rel="noopener noreferrer"><span>02</span><div><strong>Guajira Guantanamera</strong><br>Compay Segundo</div><span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://music.apple.com/nl/album/bruca-manigu%C3%A1/1474826904?i=1474827057" target="_blank" rel="noopener noreferrer"><span>03</span><div><strong>Bruca Maniguá</strong><br>Ibrahim Ferrer</div><span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://music.apple.com/nl/album/veinte-a%C3%B1os/1766686124?i=1766686841" target="_blank" rel="noopener noreferrer"><span>04</span><div><strong>Veinte Años</strong><br>Omara Portuondo</div><span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://music.apple.com/nl/album/la-enga%C3%B1adora/1716599302?i=1716599303" target="_blank" rel="noopener noreferrer"><span>05</span><div><strong>La Engañadora</strong><br>Rubén González</div><span aria-hidden="true">↗</span></a></li>
+    </ol>
+  </section>
   <!-- Mojito Gallery -->
   <section class="py-16 md:py-20 bg-white relative overflow-hidden" aria-labelledby="galerij-heading">
     <div class="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-rum-100/30 to-transparent" aria-hidden="true"></div>
@@ -915,71 +1005,10 @@
     </div>
   </section>
 
-  <!-- Variations Section -->
-  <section id="variaties" class="py-24 md:py-32 bg-rum-100/50 relative">
-    <div class="max-w-7xl mx-auto px-6">
-      <div class="text-center mb-16 animate-on-scroll">
-        <h2 class="section-title mb-4">
-          <span class="text-rum-700">Mojito</span> Variaties
-        </h2>
-        <p class="section-subtitle mx-auto">
-          Klassiek is perfect, maar experimenteer gerust met deze moderne interpretaties.
-        </p>
-      </div>
-      
-      <div class="grid lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] gap-8 lg:gap-12 items-start">
-        <article class="animate-on-scroll stagger-1 bg-white rounded-[2rem] p-8 sm:p-10 ring-1 ring-rum-200/60 shadow-sm">
-          <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-6 mb-8">
-            <div class="max-w-xl">
-              <span class="inline-flex items-center gap-2 px-3 py-1.5 bg-rum-100 text-rum-700 text-xs font-semibold tracking-[0.16em] uppercase rounded-full mb-4">
-                Eerst Proeven
-              </span>
-              <h3 class="font-display text-3xl sm:text-4xl font-bold text-rum-800 mb-3">Klassiek eerst</h3>
-              <p class="text-rum-800 text-base sm:text-lg leading-relaxed">
-                Begin altijd met de klassieke Cubaanse versie. Zo proef je eerst de balans van rum,
-                limoen, rietsuiker, hierbabuena en spuitwater voordat je gaat variëren.
-              </p>
-            </div>
-          </div>
-
-          <div class="grid sm:grid-cols-3 gap-4 text-sm">
-            <div class="bg-rum-50 rounded-2xl p-5">
-              <p class="uppercase tracking-[0.18em] text-rum-700 mb-2">Smaak</p>
-              <p class="font-display text-2xl text-rum-800">Strak & fris</p>
-            </div>
-            <div class="bg-rum-50 rounded-2xl p-5">
-              <p class="uppercase tracking-[0.18em] text-rum-700 mb-2">Balans</p>
-              <p class="font-display text-2xl text-rum-800">Zoet, zuur, kruidig</p>
-            </div>
-            <div class="bg-rum-50 rounded-2xl p-5">
-              <p class="uppercase tracking-[0.18em] text-rum-700 mb-2">Moment</p>
-              <p class="font-display text-2xl text-rum-800">Altijd eerst</p>
-            </div>
-          </div>
-        </article>
-
-        <aside class="animate-on-scroll stagger-2 rounded-[2rem] bg-rum-50 p-8 ring-1 ring-rum-200/50">
-          <h3 class="font-display text-2xl font-bold text-rum-800 mb-5">Drie variaties, kort</h3>
-          <ul class="space-y-4">
-            <li class="border-l-2 border-coral-300 pl-4">
-              <p class="font-semibold text-rum-900">Aardbei</p>
-              <p class="text-rum-800 text-sm leading-relaxed">Rond, zomers en iets zachter van citrus.</p>
-            </li>
-            <li class="border-l-2 border-lime-400 pl-4">
-              <p class="font-semibold text-rum-900">Passievrucht</p>
-              <p class="text-rum-800 text-sm leading-relaxed">Extra geur en frisse zuren, zonder de basis te verliezen.</p>
-            </li>
-            <li class="border-l-2 border-mint-300 pl-4">
-              <p class="font-semibold text-rum-900">Extra munt</p>
-              <p class="text-rum-800 text-sm leading-relaxed">Koeler en uitgesprokener voor wie vooral op aroma drinkt.</p>
-            </li>
-          </ul>
-          <p class="mt-6 text-sm italic text-rum-700">
-            Begin klassiek. Variaties zijn bijzaak, geen alternatief recept.
-          </p>
-        </aside>
-      </div>
-    </div>
+  <section id="variaties" class="extras">
+    <h2 class="section-title">Mojito’s met een twist</h2>
+    <p>Kies je smaak en pas het aantal glazen aan. De bereidingswijze geldt per glas.</p>
+    <div id="flavours"></div>
   </section>
 
   <!-- CTA Section -->
@@ -1032,7 +1061,9 @@
             <li><a href="#geschiedenis" class="text-rum-200 hover:text-rum-100 transition-colors">Geschiedenis sectie</a></li>
             <li><a href="#hemingway" class="text-rum-200 hover:text-rum-100 transition-colors">Hemingway sectie</a></li>
             <li><a href="#cultuur" class="text-rum-200 hover:text-rum-100 transition-colors">Cultuur sectie</a></li>
-            <li><a href="#variaties" class="text-rum-200 hover:text-rum-100 transition-colors">Variaties sectie</a></li>
+            <li><a href="#variaties" class="text-rum-200 hover:text-rum-100 transition-colors">Variaties</a></li>
+            <li><a href="#cuba">Kaart van Cuba</a></li>
+            <li><a href="#muziek">Muziek</a></li>
           </ul>
         </div>
         <div>
@@ -1204,6 +1235,7 @@
     </div>
   </dialog>
   <article id="paper" class="hidden"></article>
+  <script src="extras.min.js"></script>
   <script src="recept.min.js"></script>
 </body>
 </html>
