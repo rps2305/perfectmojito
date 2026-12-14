@@ -380,7 +380,7 @@ a {
 }
 
 /* Recept en cocktailmodus */
-#recept, #vragen, #verhaal { scroll-margin-top: 6rem; }
+#recept, #receptvideo, #vragen, #verhaal { scroll-margin-top: 6rem; }
 #shopping label {
   display: flex;
   gap: 1rem;
