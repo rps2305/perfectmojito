@@ -39,11 +39,11 @@
   --color-rum-300: #E8BE8A;
   --color-rum-400: #D4A574;
   --color-rum-500: #C4935A;
-  --color-rum-600: #B07A42;
-  --color-rum-700: #8F6234;
-  --color-rum-800: #7A5233;
+  --color-rum-600: #84552e;
+  --color-rum-700: #714721;
+  --color-rum-800: #623f27;
   --color-rum-900: #5C3D27;
-  --color-rum-950: #432A1B;
+  --color-rum-950: #321c10;
   
   --color-mint-50: #F0FDF4;
   --color-mint-100: #DCFCE7;
@@ -58,7 +58,7 @@
   
   --color-lime-light: #F7FFE8;
   --color-lime: #C5E17A;
-  --color-lime-dark: #4A7A0F;
+  --color-lime-dark: #395e0c;
   
   --color-coral-light: #FFF0F0;
   --color-coral: #FF6B6B;
@@ -66,7 +66,7 @@
 
   --color-soda-100: #E6F7FB;
   --color-soda-600: #2F8FA7;
-  --color-soda-700: #226C80;
+  --color-soda-700: #185267;
   
   --color-citrus-light: #FFFEF5;
   --color-citrus: #F5F5DC;
@@ -384,11 +384,11 @@ a {
 #shopping label {
   display: flex;
   gap: 1rem;
-  padding: 1rem 1.5rem;
+  padding: .8rem .25rem;
   align-items: center;
   cursor: pointer;
 }
-#shopping label:has(:checked) { background: var(--color-mint-100); }
+
 #shopping input, #awake, #mix progress {
   accent-color: var(--color-mint-900);
 }
@@ -429,3 +429,64 @@ html:has(#mix[open]) { overflow: hidden; }
   #paper h1, #paper h2 { font: bold 18pt serif; margin: 1em 0; }
   #paper p { margin-bottom: .6em; break-inside: avoid; }
 }
+
+.recipe-sheet {
+  display: grid;
+  max-width: 68rem;
+  margin-inline: auto;
+  border-radius: 2rem;
+  background: white;
+  padding: clamp(1rem, 3vw, 2.5rem);
+  gap: clamp(1rem, 4vw, 4rem);
+}
+.portion-bar, .portions, .recipe-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+.portion-bar {
+  font-size: clamp(1.45rem, 2.3vw, 2rem);
+  border-bottom: 1px solid var(--color-rum-200);
+  padding-block: .25rem 1rem;
+}
+.portions {
+  background: var(--color-rum-50);
+  border: 1px solid var(--color-rum-200);
+  border-radius: 3rem;
+  font-size: 1rem;
+  gap: 0;
+  flex-wrap: nowrap;
+}
+.portions button {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+.portions button:disabled { opacity: .5; cursor: default; }
+.portions button:enabled:hover, #more { color: white; background: var(--color-mint-900); }
+.recipe-tools {
+  background: var(--color-rum-50);
+  align-self: start;
+  border-radius: 1.5rem;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+}
+.recipe-links { justify-content: flex-start; gap: .75rem 1.5rem; font-size: .925rem; font-weight: 600; }
+.recipe-links > * { cursor: pointer; text-decoration: underline; text-underline-offset: .25rem; }
+
+#shopping input:checked + span { text-decoration: line-through; text-decoration-color: var(--color-mint-800); }
+@media (min-width: 900px) {
+  .recipe-sheet { grid-template-columns: 1.4fr 1fr; }
+  .recipe-tools { position: sticky; top: 6rem; }
+}
+@media (max-width: 520px) {
+  .portion-bar { justify-content: center; flex-direction: column; }
+  .portions { width: min(100%, 14rem); }
+}
+.info-page h2 { font: bold 1.8rem var(--font-display); margin-top: 2rem; }
+.info-page p { margin: 1rem 0; line-height: 1.7; }
+.info-page a { text-decoration: underline; text-underline-offset: .2em; }
+@media print { body.info-page > main { display: block !important; } }

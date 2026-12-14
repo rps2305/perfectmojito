@@ -114,11 +114,22 @@ function getJpgQuality(base) {
 }
 
 const tailwindCommand = resolveCommand('tailwindcss', [path.join(root, 'node_modules', '.bin', 'tailwindcss')]);
-const cwebpCommand = resolveCommand('cwebp', ['/opt/homebrew/bin/cwebp'], { required: false });
+const cwebpCommand = resolveCommand('cwebp', ['/opt/homebrew/bin/cwebp']);
 const magickCommand = resolveCommand('magick', ['/opt/homebrew/bin/magick'], { required: false });
 const sipsCommand = resolveCommand('sips', ['/usr/bin/sips'], { required: false });
 const sourceHtml = readFileSync(sourceHtmlPath, 'utf8');
-const referencedAssets = extractReferencedAssets(sourceHtml);
+const referencedAssets = extractReferencedAssets(sourceHtml + readFileSync(path.join(staticDir, 'site.js'), 'utf8'));
+
+// Keep previously published JPEG links working for bookmarks and cached pages.
+for (const variant of referencedAssets.webps) {
+  const base = variant.replace(/-\d+\.webp$/, '');
+  if (!sourceHtml.includes('src="images/webp/' + base + '-')) continue;
+  if (existsSync(path.join(root, 'images', base + '.png')) || existsSync(path.join(imagesSourceDir, base + '.jpg')) || existsSync(path.join(root, 'images', base + '.jpg'))) {
+    referencedAssets.jpgs.add(base + '.jpg');
+  } else if (existsSync(path.join(root, 'images', base + '.jpeg'))) {
+    referencedAssets.jpegs.add(base + '.jpeg');
+  }
+}
 
 rmSync(distDir, { recursive: true, force: true });
 ensureDir(distDir);

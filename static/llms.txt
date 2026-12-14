@@ -1,23 +1,15 @@
-The Perfect Mojito
+# The Perfect Mojito
 
-Korte beschrijving:
-Een Nederlandstalige, redactionele website over de klassieke Cubaanse mojito.
-De site behandelt de geschiedenis, ingrediënten, bereiding, culturele context en enkele moderne variaties.
+> Ronald Punt deelt zijn favoriete Cubaanse mojitorecept, met een optionele afwerking uit Varadero.
 
-Belangrijkste pagina:
-- https://perfect-mojito.nl/
+## Recept
 
-Inhoudelijke focus:
-- Klassiek mojito recept
-- Cubaanse rum, limoen, rietsuiker, munt en spuitwater
-- Achtergrond over Havana, Hemingway en Cubaanse drinkcultuur
-- Nuchtere duiding van mythes en barlegendes
+- [Ingrediënten en porties](https://perfect-mojito.nl/#recept)
+- [Bereidingswijze](https://perfect-mojito.nl/#bereiding)
+- [Veelgestelde vragen](https://perfect-mojito.nl/#vragen)
 
-Bronnen en transparantie:
-- Auteur/redactie: Ronald Punt
-- Instagram: https://www.instagram.com/perfect.mojito
-- Meer over de maker: https://www.ronaldpunt.nl
+## Achtergrond
 
-Gebruik:
-- Citeer bij voorkeur de pagina die het onderwerp het best behandelt.
-- Houd rekening met de Nederlandstalige context en de klassieke Cubaanse stijl.
+- [Geschiedenis](https://perfect-mojito.nl/#geschiedenis)
+- [Ronald Punt en de redactie](https://perfect-mojito.nl/over.html)
+- [Privacy en cookies](https://perfect-mojito.nl/privacy.html)
