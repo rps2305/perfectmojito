@@ -339,14 +339,6 @@
           Zet je ingrediënten klaar en vink af wat je al hebt.</p>
       </div>
 
-      <div class="relative mb-8 sm:mb-12 animate-on-scroll overflow-hidden rounded-[2rem] ring-1 ring-rum-200/60 bg-white">
-        <img src="images/webp/cocktail-setup-mixed-drinks-mint-lime-ice-glasses-gin-rum-lemonade-hawaiian-punch-400.webp" srcset="images/webp/cocktail-setup-mixed-drinks-mint-lime-ice-glasses-gin-rum-lemonade-hawaiian-punch-400.webp 400w, images/webp/cocktail-setup-mixed-drinks-mint-lime-ice-glasses-gin-rum-lemonade-hawaiian-punch-800.webp 800w, images/webp/cocktail-setup-mixed-drinks-mint-lime-ice-glasses-gin-rum-lemonade-hawaiian-punch-1200.webp 1200w" sizes="100vw" alt="Overzicht van mojito-ingrediënten met munt, limoen, ijs en glazen op een baropstelling" class="w-full h-[21rem] sm:h-96 lg:h-[26.5rem] object-cover" loading="lazy" decoding="async" width="300" height="200">
-        <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-citrus-dark/85 via-citrus-dark/45 to-transparent p-5 sm:p-6">
-          <p class="font-display text-2xl sm:text-3xl text-white mb-2">Alles wat je nodig hebt, niets wat afleidt</p>
-          <p class="text-rum-100 text-sm sm:text-base max-w-2xl">Een goede mojito draait niet om veel ingrediënten, maar om frisse producten, de juiste verhoudingen en genoeg ruimte in het glas.</p>
-        </div>
-      </div>
-      
       <div id="recept" class="recipe-sheet text-rum-800">
         <div>
           <div class="portion-bar">
@@ -357,7 +349,7 @@
               <button id="more" aria-label="Een glas meer">+</button>
             </div>
           </div>
-          <ul id="shopping" class="divide-y divide-rum-100 text-sm sm:text-base">
+          <ul id="shopping">
             <li><label><input type="checkbox"><span><strong class="font-display text-xl">Witte Cubaanse rum</strong><br><span data-qty="60">60</span> ml Havana Club 3 Años of een andere lichte Cubaanse rum.</span></label></li>
             <li><label><input type="checkbox"><span><strong class="font-display text-xl">Verse limoen</strong><br>Sap van <span id="lime">½ limoen</span> plus <span data-qty="2">2</span> tot <span data-qty="3">3</span> partjes.</span></label></li>
             <li><label><input type="checkbox"><span><strong class="font-display text-xl">Rietsuiker</strong><br><span data-qty="2">2</span> theelepels.</span></label></li>
@@ -368,15 +360,18 @@
           </ul>
         </div>
         <aside class="recipe-tools">
+          <img src="images/webp/cocktail-setup-mixed-drinks-mint-lime-ice-glasses-gin-rum-lemonade-hawaiian-punch-400.webp" srcset="images/webp/cocktail-setup-mixed-drinks-mint-lime-ice-glasses-gin-rum-lemonade-hawaiian-punch-400.webp 400w, images/webp/cocktail-setup-mixed-drinks-mint-lime-ice-glasses-gin-rum-lemonade-hawaiian-punch-800.webp 800w, images/webp/cocktail-setup-mixed-drinks-mint-lime-ice-glasses-gin-rum-lemonade-hawaiian-punch-1200.webp 1200w" sizes="(min-width: 900px) 405px, 85vw" alt="Overzicht van mojito-ingrediënten met munt, limoen, ijs en glazen op een baropstelling" class="recipe-photo" loading="lazy" decoding="async" width="300" height="200">
+          <div class="recipe-action">
           <p class="uppercase tracking-widest text-xs font-bold mb-3">6 stappen · 5 min per glas</p>
           <h3 class="font-display text-3xl font-bold mb-3">Klaar om te mixen?</h3>
-          <p>Leg een stamper en een lange lepel klaar. Volg de stappen één voor één of <a href="#bereiding" class="underline">bekijk het hele recept</a>.</p>
+          <p>Pak je stamper en een lange lepel. Volg de stappen of <a href="#bereiding" class="underline">bekijk het hele recept</a>.</p>
           <button class="btn-primary my-5" data-start>Start met bereiden</button>
           <div class="recipe-links">
             <button id="print-mix">Afdrukken</button>
             <a id="share-mix" target="_blank" rel="noopener noreferrer">Delen via WhatsApp</a>
           </div>
           <p class="mt-6 text-sm"><a class="underline" href="#vragen">Veelgemaakte fouten</a> · <a class="underline" href="#verhaal">Mijn verhaal</a></p>
+          </div>
         </aside>
       </div>
     </div>

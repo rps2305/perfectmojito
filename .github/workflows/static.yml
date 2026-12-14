@@ -39,6 +39,7 @@ jobs:
           npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --minify
           npm run build:js
           cp src/index.html dist/index.html
+          node scripts/version-styles.mjs
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
