@@ -131,11 +131,6 @@ html {
   position: relative;
 }
 
-.defer-render {
-  content-visibility: auto;
-  contain-intrinsic-size: 1000px;
-}
-
 .bg-grain::before {
   content: '';
   position: absolute;
@@ -320,16 +315,6 @@ html {
   transform: scale(1.05);
 }
 
-/* Scroll indicator bounce animation */
-@keyframes scrollBounce {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(8px); }
-}
-
-.scroll-indicator {
-  animation: scrollBounce 2s ease-in-out infinite;
-}
-
 /* Link color transition */
 a {
   transition: color 0.2s var(--ease-out-quart);
@@ -392,4 +377,55 @@ a {
     -ms-overflow-style: none;
     scrollbar-width: none;
   }
+}
+
+/* Recept en cocktailmodus */
+#recept, #vragen, #verhaal { scroll-margin-top: 6rem; }
+#shopping label {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  align-items: center;
+  cursor: pointer;
+}
+#shopping label:has(:checked) { background: var(--color-mint-100); }
+#shopping input, #awake, #mix progress {
+  accent-color: var(--color-mint-900);
+}
+#shopping input, #awake { flex: none; width: 1.25rem; height: 1.25rem; vertical-align: middle; }
+.mix-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+.mix-controls :is(button,a) {
+  border-radius: 2rem;
+  background: white;
+  border: 1px solid var(--color-rum-300);
+  padding: .6rem 1rem;
+  font-weight: 600;
+  min-height: 46px;
+  min-width: 46px;
+  cursor: pointer;
+}
+.mix-controls :disabled { opacity: .45; cursor: default; }
+.mix-controls :is(button:enabled,a):hover, #mix #next {
+  color: white;
+  background: var(--color-rum-800);
+}
+#mix {
+  margin: auto;
+  width: min(100%, 38rem);
+  max-width: 100%;
+  max-height: 100dvh;
+  border-radius: 2rem;
+  color: var(--color-rum-900);
+  background: var(--color-rum-50);
+}
+#mix::backdrop { background: rgb(32 24 11 / 65%); }
+html:has(#mix[open]) { overflow: hidden; }
+@media (max-width: 640px) {
+  #mix { height: 100dvh; width: 100%; border-radius: 0; }
+}
+@media print {
+  body > :not(#paper) { display: none !important; }
+  #paper { display: block !important; padding: 10mm; color: black; font: 11pt/1.35 sans-serif; }
+  #paper h1, #paper h2 { font: bold 18pt serif; margin: 1em 0; }
+  #paper p { margin-bottom: .6em; break-inside: avoid; }
 }
