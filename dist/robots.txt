@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://perfect-mojito.nl/sitemap.xml
+Sitemap: https://www.perfect-mojito.nl/sitemap.xml

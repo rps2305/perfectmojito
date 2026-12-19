@@ -39,7 +39,7 @@ if (location.protocol === 'file:') {
     };
     player.onplay = () => { play.hidden = true; id('video-status').textContent = ''; };
     player.onended = () => { play.hidden = false; };
-    id('copy-video').onclick = () => copy('https://perfect-mojito.nl/#receptvideo', id('video-status'));
+    id('copy-video').onclick = () => copy('https://www.perfect-mojito.nl/#receptvideo', id('video-status'));
     id('copy-list').onclick = () => copy(id('send-list').dataset.list, id('list-status'));
 
     const radios = [...document.querySelectorAll('.stars input')];

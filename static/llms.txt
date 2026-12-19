@@ -4,12 +4,12 @@
 
 ## Recept
 
-- [Ingrediënten en porties](https://perfect-mojito.nl/#recept)
-- [Bereidingswijze](https://perfect-mojito.nl/#bereiding)
-- [Veelgestelde vragen](https://perfect-mojito.nl/#vragen)
+- [Ingrediënten en porties](https://www.perfect-mojito.nl/#recept)
+- [Bereidingswijze](https://www.perfect-mojito.nl/#bereiding)
+- [Veelgestelde vragen](https://www.perfect-mojito.nl/#vragen)
 
 ## Achtergrond
 
-- [Geschiedenis](https://perfect-mojito.nl/#geschiedenis)
-- [Ronald Punt en de redactie](https://perfect-mojito.nl/over.html)
-- [Privacy en cookies](https://perfect-mojito.nl/privacy.html)
+- [Geschiedenis](https://www.perfect-mojito.nl/#geschiedenis)
+- [Ronald Punt en de redactie](https://www.perfect-mojito.nl/over.html)
+- [Privacy en cookies](https://www.perfect-mojito.nl/privacy.html)
